@@ -1,0 +1,7 @@
+#C One bit of the adder, holding 0.
+#C 1-bit ripple-carry adder: 1 tub-variant CC semi-Snarks (S. Petrov, 2013), 30 cells each.
+#C Low bit on the right. Each block's position is one bit; each glider adds 1 to its bit.
+#C A glider leaving at the far left is the carry out.
+x = 19, y = 19, rule = B3/S23
+2o$bo$bobo$2b2o2$17b2o$17b2o3$2o$2o5b2o$7b2o2$13bo$12bobo$5b2o6bo$6bo$
+3b3o$3bo!

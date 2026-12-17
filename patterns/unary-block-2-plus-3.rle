@@ -1,0 +1,7 @@
+#C Unary 2 + 3 = 5 with a single block as the register (sliding block memory).
+#C Each pair of gliders pulls the block one cell diagonally toward the gliders.
+#C Two pairs arrive, then three more; the block ends 5 cells from where it started.
+x = 67, y = 69, rule = B3/S23
+o$b2o$2o5$2bo$3bo$b3o5bo$10b2o$9b2o5$11bo$12bo$10b3o5bo$19b2o$18b2o5$2
+0bo$21bo$19b3o18$45bo$46b2o$45b2o5$47bo$48bo$46b3o5bo$55b2o$54b2o5$56b
+o$57bo$55b3o4$65b2o$65b2o!

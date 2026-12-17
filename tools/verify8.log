@@ -1,0 +1,9 @@
+32/256 rows, failures so far 0, 27s
+64/256 rows, failures so far 0, 57s
+96/256 rows, failures so far 0, 87s
+128/256 rows, failures so far 0, 119s
+160/256 rows, failures so far 0, 147s
+192/256 rows, failures so far 0, 178s
+224/256 rows, failures so far 0, 214s
+256/256 rows, failures so far 0, 246s
+N=8 k=14: 65536/65536 sums correct; slowest settle <= 640 gens; failures: []

@@ -1,0 +1,11 @@
+#C 7 + 5 = 12 on a 4-bit adder.
+#C 4-bit ripple-carry adder: 4 tub-variant CC semi-Snarks (S. Petrov, 2013), 30 cells each.
+#C Low bit on the right. Each block's position is one bit; each glider adds 1 to its bit.
+#C A glider leaving at the far left is the carry out.
+x = 49, y = 43, rule = B3/S23
+3bo19bo$3b3o17b3o$6bo19bo$5b2o6bo11b2o6bo$12bobo17bobo$13bo19bo2$7b2o$
+2o5b2o11b2o$2o18b2o6b2o$28b2o2$17b2o18b2o$17b2o18b2o2$2b2o18b2o$bobo17
+bobo$bo19bo$2o18b2o2$26bo19bo$24b2o18b2o$25b2o18b2o2$10b2o18b2o$11bo19
+bo$11bobo17bobo$12b2o18b2o2$27b2o18b2o$27b2o18b2o2$18b2o18b2o$10b2o6b2
+o10b2o6b2o$10b2o18b2o3$23bo19bo$22bobo17bobo$15b2o6bo11b2o6bo$16bo19bo
+$13b3o17b3o$13bo19bo!

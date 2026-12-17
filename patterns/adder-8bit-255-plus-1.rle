@@ -1,0 +1,15 @@
+#C 255 + 1 = 256: the carry ripples through all 8 bits and leaves.
+#C 8-bit ripple-carry adder: 8 tub-variant CC semi-Snarks (S. Petrov, 2013), 30 cells each.
+#C Low bit on the right. Each block's position is one bit; each glider adds 1 to its bit.
+#C A glider leaving at the far left is the carry out.
+x = 89, y = 43, rule = B3/S23
+3bo19bo19bo19bo$3b3o17b3o17b3o17b3o$6bo19bo19bo19bo$5b2o6bo11b2o6bo11b
+2o6bo11b2o6bo$12bobo17bobo17bobo17bobo$13bo19bo19bo19bo3$2o18b2o18b2o1
+8b2o$2o6b2o10b2o6b2o10b2o6b2o10b2o6b2o$8b2o18b2o18b2o18b2o2$17b2o18b2o
+18b2o18b2o$17b2o18b2o18b2o18b2o2$2b2o18b2o18b2o18b2o$bobo17bobo17bobo1
+7bobo$bo19bo19bo19bo$2o18b2o18b2o18b2o2$86bo$84b2o$85b2o2$10b2o18b2o18
+b2o18b2o$11bo19bo19bo19bo$11bobo17bobo17bobo17bobo$12b2o18b2o18b2o18b2
+o2$27b2o18b2o18b2o18b2o$27b2o18b2o18b2o18b2o2$18b2o18b2o18b2o18b2o$10b
+2o6b2o10b2o6b2o10b2o6b2o10b2o6b2o$10b2o18b2o18b2o18b2o3$23bo19bo19bo19
+bo$22bobo17bobo17bobo17bobo$15b2o6bo11b2o6bo11b2o6bo11b2o6bo$16bo19bo1
+9bo19bo$13b3o17b3o17b3o17b3o$13bo19bo19bo19bo!
